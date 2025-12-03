@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Evaluacion</string>
+    <string name="agregar_estudiante">Agregar nuevo estudiante</string>
+
+    <string name="rut_label">RUT</string>
+    <string name="edad_label">Edad</string>
+
+    <string name="hint_rut">Número de RUT</string>
+    <string name="hint_nombre">Nombre(s)</string>
+    <string name="hint_apellido">Apellido(s)</string>
+    <string name="hint_edad">Edad</string>
+
+    <string name="btn_guardar">GUARDAR ESTUDIANTE</string>
+    <string name="btn_actualizar">ACTUALIZAR DATOS</string>
+    <string name="btn_editar">EDITAR</string>
+    <string name="btn_eliminar">ELIMINAR</string>
+
+    <string name="placeholder_nombre_completo">Nombre Completo de Estudiante</string>
+    <string name="placeholder_rut">RUT: 12.345.678-9</string>
+    <string name="placeholder_edad">Edad: 25</string>
+    <string name="btn_ver_lista">VER LISTA DE ESTUDIANTES</string>
+
+</resources>
